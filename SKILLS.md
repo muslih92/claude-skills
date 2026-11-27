@@ -1,6 +1,6 @@
 # فهرس المهارات
 
-إجمالي المهارات: **363** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات: **372** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
 ## muslih (24)
 
@@ -30,6 +30,22 @@
 | [theme-palettes](skills/muslih/theme-palettes/SKILL.md) | Use instead of theme-factory when applying or creating a color + font theme for the user's slides, docs, reports, infographics or landing pages, with Arabic/WTT font overrides. |
 | [ui-ux-pro-max](skills/muslih/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, desktop: use when designing, building, reviewing or fixing interfaces, layout, color, typography, accessibility, motion, charts, RTL. |
 | [webapp-testing](skills/muslih/webapp-testing/SKILL.md) | Use to test, debug, or screenshot local web apps with Python Playwright: verify UI behavior, capture console logs, check forms and flows (e.g. StationOps, Lovable apps). |
+
+## community (9)
+
+مهارات مفتوحة المصدر من مطورين خارجيين (Ponytail · Agent Reach · Lemo-Opuscar · NVIDIA SkillSpector).
+
+| المهارة | الوصف |
+|---|---|
+| [agent-reach](skills/community/agent-reach/SKILL.md) | 只读读取各平台内容：搜索、读帖、看评论、取字幕、查行情和职位。 Use when 用户提到或贴出链接：小红书/xiaohongshu、B站/bilibili、Twitter/X、Reddit、 YouTube（字幕、转录）、GitHub、V2EX、雪球/股票行情、LinkedIn/Boss直聘 职位、 Instagram、Facebook、小宇宙播客；或说"帮我搜/看看/读一下这个链接"而自带网页搜索/读取不可用、失败或拿不到正文… |
+| [lemo-opuscar](skills/community/lemo-opuscar/SKILL.md) | Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产… |
+| [ponytail](skills/community/ponytail/SKILL.md) | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when … |
+| [ponytail-audit](skills/community/ponytail-audit/SKILL.md) | Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot rep… |
+| [ponytail-debt](skills/community/ponytail-debt/SKILL.md) | List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for "ponytail debt", "what did ponytail defer", "list the shortcuts", /ponytail-debt. |
+| [ponytail-gain](skills/community/ponytail-gain/SKILL.md) | Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, "what does ponytail save", "ponytail impact". |
+| [ponytail-help](skills/community/ponytail-help/SKILL.md) | Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, "ponytail help", "how do I use ponytail". |
+| [ponytail-review](skills/community/ponytail-review/SKILL.md) | Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is… |
+| [skill-inspector](skills/community/skill-inspector/SKILL.md) | Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or… |
 
 ## anthropic/claude-plugins-official (62)
 
