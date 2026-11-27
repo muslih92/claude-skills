@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات: **362** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات: **363** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-## muslih (23)
+## muslih (24)
 
 | المهارة | الوصف |
 |---|---|
@@ -25,6 +25,7 @@
 | [muapi-youtube-thumbnail](skills/muslih/muapi-youtube-thumbnail/SKILL.md) | Design a high-CTR YouTube thumbnail image with overlay-text and placement guidance via muapi.ai. |
 | [obsidian-cli-tools](skills/muslih/obsidian-cli-tools/SKILL.md) | Use to operate Obsidian vaults from the terminal: Obsidian CLI (notes, search, tasks, plugin/theme dev), Obsidian Headless `ob` (Sync/Publish), Defuddle web-to-Markdown, Knap templates. |
 | [obsidian-notes-bases](skills/muslih/obsidian-notes-bases/SKILL.md) | Use when writing or editing Obsidian notes (.md) or Bases (.base): wikilinks, embeds, callouts, properties, tags, Bases filters/formulas/views, and Minimal theme cssclasses. |
+| [satr-leads](skills/muslih/satr-leads/SKILL.md) | صياد العملاء من سطر. يدوّر لك على عملاء من قوقل ماب، ويختار اللي يحتاجون خدمتك أكثر، ويكتب لكل واحد رسالة واتساب أو إيميل فيها شي حقيقي من صفحته، ويصمّم عينة باسمه، ويتابع معك الردود لين ينحجز الموعد. ما يرسل شي بنفسه… |
 | [tailwind-daisyui](skills/muslih/tailwind-daisyui/SKILL.md) | Use when styling any web UI with Tailwind CSS v4 and/or daisyUI v5 classes, themes, RTL Arabic layouts, or quick HTML prototypes. |
 | [theme-palettes](skills/muslih/theme-palettes/SKILL.md) | Use instead of theme-factory when applying or creating a color + font theme for the user's slides, docs, reports, infographics or landing pages, with Arabic/WTT font overrides. |
 | [ui-ux-pro-max](skills/muslih/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, desktop: use when designing, building, reviewing or fixing interfaces, layout, color, typography, accessibility, motion, charts, RTL. |
