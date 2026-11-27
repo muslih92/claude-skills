@@ -1,0 +1,21 @@
+[submodule "anthropics/claude-code-playground"]
+	path = anthropics/claude-code-playground
+	url = https://github.com/anthropics/claude-code-playground.git
+[submodule "anthropics/skills"]
+	path = anthropics/skills
+	url = https://github.com/anthropics/skills.git
+[submodule "anthropics/claude-plugins-official"]
+	path = anthropics/claude-plugins-official
+	url = https://github.com/anthropics/claude-plugins-official.git
+[submodule "anthropics/launch-your-agent"]
+	path = anthropics/launch-your-agent
+	url = https://github.com/anthropics/launch-your-agent.git
+[submodule "anthropics/knowledge-work-plugins"]
+	path = anthropics/knowledge-work-plugins
+	url = https://github.com/anthropics/knowledge-work-plugins.git
+[submodule "anthropics/claude-quickstarts"]
+	path = anthropics/claude-quickstarts
+	url = https://github.com/anthropics/claude-quickstarts.git
+[submodule "anthropics/prompt-eng-interactive-tutorial"]
+	path = anthropics/prompt-eng-interactive-tutorial
+	url = https://github.com/anthropics/prompt-eng-interactive-tutorial.git
