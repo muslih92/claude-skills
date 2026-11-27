@@ -38,7 +38,7 @@ def slug_for(skill_dir: Path, repo: str) -> str:
         i = len(rel) - 1 - rel[::-1].index("skills")
         before = [x for x in rel[:i] if x not in {"plugins", "external_plugins", ".claude"}]
         prefix = before[-1] if before else ""
-        name = rel[-1]
+        name = "-".join(rel[i + 1:])  # keeps nested skills (e.g. video-sdk-web) unique
         return f"{prefix}--{name}" if prefix and prefix != repo and prefix != name else name
     return "--".join(rel)
 
