@@ -39,6 +39,22 @@ git commit -am "Update Anthropic submodules" && git push
 
 مهارة launch-your-agent: افتح Claude Code داخل `anthropics/launch-your-agent` وشغّل `/launch-your-agent`.
 
+
+## 📚 مجموعة المهارات الموحّدة — `skills/`
+
+كل المهارات مجمّعة كنسخ فعلية في مجلد واحد، والفهرس الكامل في **[SKILLS.md](SKILLS.md)**:
+
+- `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
+- `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
+
+لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).
+
+### تحديث المجموعة
+```bash
+git submodule update --remote --merge
+python3 scripts/sync-skills.py path/to/our-skills   # يعيد بناء skills/ و SKILLS.md
+```
+
 ## مهاراتنا الخاصة
 
-ضع مهارات المؤسسة في `custom/<اسم-المهارة>/SKILL.md`.
+ضع أي مهارة جديدة في `custom/<اسم-المهارة>/SKILL.md`، ثم شغّل `python3 scripts/sync-skills.py custom` لتدخل في `skills/muslih/` والفهرس.
