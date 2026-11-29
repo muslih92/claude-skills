@@ -19,3 +19,46 @@
 [submodule "anthropics/prompt-eng-interactive-tutorial"]
 	path = anthropics/prompt-eng-interactive-tutorial
 	url = https://github.com/anthropics/prompt-eng-interactive-tutorial.git
+[submodule "anthropics/claude-code"]
+	path = anthropics/claude-code
+	url = https://github.com/anthropics/claude-code.git
+[submodule "anthropics/claude-code-action"]
+	path = anthropics/claude-code-action
+	url = https://github.com/anthropics/claude-code-action.git
+[submodule "anthropics/claude-cookbooks"]
+	path = anthropics/claude-cookbooks
+	url = https://github.com/anthropics/claude-cookbooks.git
+[submodule "community/superpowers"]
+	path = community/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "community/SuperClaude_Framework"]
+	path = community/SuperClaude_Framework
+	url = https://github.com/SuperClaude-Org/SuperClaude_Framework.git
+	branch = master
+[submodule "community/claude-code-templates"]
+	path = community/claude-code-templates
+	url = https://github.com/davila7/claude-code-templates.git
+[submodule "community/awesome-claude-code"]
+	path = community/awesome-claude-code
+	url = https://github.com/hesreallyhim/awesome-claude-code.git
+[submodule "community/awesome-claude-code-subagents"]
+	path = community/awesome-claude-code-subagents
+	url = https://github.com/VoltAgent/awesome-claude-code-subagents.git
+[submodule "community/claude-squad"]
+	path = community/claude-squad
+	url = https://github.com/smtg-ai/claude-squad.git
+[submodule "community/ruflo"]
+	path = community/ruflo
+	url = https://github.com/ruvnet/ruflo.git
+[submodule "community/tdd-guard"]
+	path = community/tdd-guard
+	url = https://github.com/nizos/tdd-guard.git
+[submodule "community/claudecodeui"]
+	path = community/claudecodeui
+	url = https://github.com/siteboon/claudecodeui.git
+[submodule "mcp/playwright-mcp"]
+	path = mcp/playwright-mcp
+	url = https://github.com/microsoft/playwright-mcp.git
+[submodule "mcp/servers"]
+	path = mcp/servers
+	url = https://github.com/modelcontextprotocol/servers.git
