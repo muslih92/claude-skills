@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "skills"
 SKIP_PARTS = {"node_modules", ".git", "template", "templates"}
 
-COPY_REPOS = ["community/superpowers", "community/SuperClaude_Framework"]
+COPY_REPOS = ["community/superpowers", "community/SuperClaude_Framework", "community/ui-ux-pro-max-skill"]
 INDEX_ONLY_REPOS = ["community/claude-code-templates", "community/ruflo"]
 
 
@@ -76,13 +76,15 @@ def copy_repo(repo_dir: Path, dest_root: Path):
         return
     if dest_root.exists():
         shutil.rmtree(dest_root)
-    count = 0
+    count, names = 0, set()
     for sk in skill_files(repo_dir):
         dest = dest_root / slug_for(sk.parent, repo_dir)
-        if dest.exists():  # same skill shipped in several places — keep the first
+        name = frontmatter(sk)[0]
+        if dest.exists() or name in names:  # same skill shipped in several places — keep the first
             continue
+        names.add(name)
         shutil.copytree(sk.parent, dest, symlinks=False,
-                        ignore=shutil.ignore_patterns("node_modules", ".git"))
+                        ignore=shutil.ignore_patterns("node_modules", ".git", "__pycache__", "*.pyc"))
         count += 1
     if count:
         for lic in ("LICENSE", "LICENSE.md", "LICENSE.txt"):

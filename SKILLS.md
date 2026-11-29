@@ -1,6 +1,6 @@
 # فهرس المهارات
 
-إجمالي المهارات داخل `skills/`: **423** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات داخل `skills/`: **429** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
 وهناك **1239** مهارة إضافية من claude-code-templates و ruflo في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
 
@@ -74,13 +74,12 @@
 | [web-design-guidelines](skills/community/web-design-guidelines/SKILL.md) | vercel-labs/agent-skills | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". |
 | [writing-guidelines](skills/community/writing-guidelines/SKILL.md) | vercel-labs/agent-skills | Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check this page against the writing handbook". |
 
-## external/SuperClaude_Framework (7)
+## external/SuperClaude_Framework (6)
 
 | المهارة | الوصف |
 |---|---|
 | [Confidence Check](skills/external/SuperClaude_Framework/confidence-check/SKILL.md) | Pre-implementation confidence assessment (≥90% required). Use before starting any implementation to verify readiness with duplicate check, architecture compliance, official docs verification, OSS references, and root … |
 | [brainstorm](skills/external/SuperClaude_Framework/superclaude--brainstorm/SKILL.md) | Activate brainstorming mode for collaborative discovery and creative problem-solving. Use when users have vague requests, want to explore ideas, or need requirements discovery. |
-| [Confidence Check](skills/external/SuperClaude_Framework/superclaude--confidence-check/SKILL.md) | Pre-implementation confidence assessment (≥90% required). Use before starting any implementation to verify readiness with duplicate check, architecture compliance, official docs verification, OSS references, and root … |
 | [deep-research](skills/external/SuperClaude_Framework/superclaude--deep-research/SKILL.md) | Activate deep research mode for systematic investigation. Use when the user asks to research, investigate, explore, or needs current information with citations. |
 | [pm](skills/external/SuperClaude_Framework/superclaude--pm/SKILL.md) | Project management with PDCA cycles, confidence checks, and context persistence. Auto-activates at session start to restore context. Use for task planning, progress tracking, and structured development. |
 | [token-efficiency](skills/external/SuperClaude_Framework/superclaude--token-efficiency/SKILL.md) | Activate ultra-compressed output mode for maximum token efficiency. Use when context is running low, user requests brevity, or dealing with large-scale operations. |
@@ -105,6 +104,18 @@
 | [verification-before-completion](skills/external/superpowers/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertion… |
 | [writing-plans](skills/external/superpowers/writing-plans/SKILL.md) | Use when you have a spec or requirements for a multi-step task, before touching code |
 | [writing-skills](skills/external/superpowers/writing-skills/SKILL.md) | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
+
+## external/ui-ux-pro-max-skill (7)
+
+| المهارة | الوصف |
+|---|---|
+| [banner-design](skills/external/ui-ux-pro-max-skill/banner-design/SKILL.md) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebo… |
+| [brand](skills/external/ui-ux-pro-max-skill/brand/SKILL.md) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. |
+| [design](skills/external/ui-ux-pro-max-skill/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentati… |
+| [design-system](skills/external/ui-ux-pro-max-skill/design-system/SKILL.md) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for desig… |
+| [slides](skills/external/ui-ux-pro-max-skill/slides/SKILL.md) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
+| [ui-styling](skills/external/ui-ux-pro-max-skill/ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementi… |
+| [ui-ux-pro-max](skills/external/ui-ux-pro-max-skill/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, res… |
 
 ## anthropic/claude-cookbooks (4)
 
