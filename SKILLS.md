@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات: **369** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات: **370** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-## muslih (30)
+## muslih (31)
 
 | المهارة | الوصف |
 |---|---|
@@ -30,6 +30,7 @@
 | [obsidian-notes-bases](skills/muslih/obsidian-notes-bases/SKILL.md) | Use when writing or editing Obsidian notes (.md) or Bases (.base): wikilinks, embeds, callouts, properties, tags, Bases filters/formulas/views, and Minimal theme cssclasses. |
 | [ollama-local-llm](skills/muslih/ollama-local-llm/SKILL.md) | Use when running or integrating local/open LLMs with Ollama: install, pull/run models, REST API, OpenAI/Anthropic-compatible endpoints, Modelfiles, embeddings, or pointing Claude Code at Ollama. |
 | [open-source-creative-tools](skills/muslih/open-source-creative-tools/SKILL.md) | Use when automating or setting up OBS Studio (recording/streaming via obs-websocket), GIMP or Krita (batch image edits, scripting), or Jellyfin (self-hosted media server API). |
+| [public-apis-finder](skills/muslih/public-apis-finder/SKILL.md) | Use when the user needs a free or public API for an app or prototype (weather, currency, maps, prayer times, Quran, open data, test data, etc.), from the public-apis list, verified live before recommending. |
 | [satr-leads](skills/muslih/satr-leads/SKILL.md) | صياد العملاء من سطر. يدوّر لك على عملاء من قوقل ماب، ويختار اللي يحتاجون خدمتك أكثر، ويكتب لكل واحد رسالة واتساب أو إيميل فيها شي حقيقي من صفحته، ويصمّم عينة باسمه، ويتابع معك الردود لين ينحجز الموعد. ما يرسل شي بنفسه… |
 | [tailwind-daisyui](skills/muslih/tailwind-daisyui/SKILL.md) | Use when styling any web UI with Tailwind CSS v4 and/or daisyUI v5 classes, themes, RTL Arabic layouts, or quick HTML prototypes. |
 | [theme-palettes](skills/muslih/theme-palettes/SKILL.md) | Use instead of theme-factory when applying or creating a color + font theme for the user's slides, docs, reports, infographics or landing pages, with Arabic/WTT font overrides. |
