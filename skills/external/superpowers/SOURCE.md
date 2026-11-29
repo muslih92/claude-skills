@@ -1,0 +1,2 @@
+Source: https://github.com/obra/superpowers
+Commit: 22f0b463e7a5e579904dd6211a520321035526f7
