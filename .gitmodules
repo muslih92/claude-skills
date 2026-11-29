@@ -62,3 +62,6 @@
 [submodule "mcp/servers"]
 	path = mcp/servers
 	url = https://github.com/modelcontextprotocol/servers.git
+[submodule "community/ui-ux-pro-max-skill"]
+	path = community/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git

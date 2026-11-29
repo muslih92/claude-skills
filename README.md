@@ -31,6 +31,7 @@
 | `community/ruflo` | منصة تنسيق وكلاء متعددين (Swarms) وذاكرة دائمة — الاسم الجديد لـ Claude Flow | مهام كبيرة تحتاج فريق وكلاء |
 | `community/tdd-guard` | hooks تفرض TDD: تمنع كتابة كود بدون اختبار فاشل أولاً (يدعم PHPUnit وJest وpytest…) | ضبط جودة كود StationOps |
 | `community/claudecodeui` | واجهة ويب وجوال لإدارة جلسات Claude Code عن بُعد | متابعة الشغل من الجوال |
+| `community/ui-ux-pro-max-skill` | UI/UX Pro Max كاملة: 7 مهارات (ui-ux-pro-max, design, design-system, brand, slides, banner-design, ui-styling) مع قواعد البيانات وأداة البحث | التصميم في StationOps وكل مشاريعنا — `python3 skills/external/ui-ux-pro-max-skill/ui-ux-pro-max/scripts/search.py "..." --design-system` |
 
 ## خوادم MCP — `mcp/`
 
@@ -84,14 +85,20 @@ npx claude-code-templates@latest                        # متصفح القوا�
 - `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
 - `skills/community/` — مهارات مجتمعية مختارة (الكتابة، التسويق، n8n، Vercel، Hugging Face، NotebookLM…) مع تراخيصها
 - `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
+- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max (مع LICENSE و SOURCE.md)
+- **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)** — فهرس بأكثر من 1200 مهارة من claude-code-templates و ruflo، بروابط مباشرة للمصدر (لم تُنسخ لحجمها الكبير)
 
 لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).
 
 ### تحديث المجموعة
 ```bash
-git submodule update --remote --merge
-python3 scripts/sync-skills.py path/to/our-skills   # يعيد بناء skills/ و SKILLS.md
+git submodule update --init --remote --merge --depth 1
+python3 scripts/sync-skills.py path/to/our-skills   # يحدّث skills/ و SKILLS.md و SKILLS-EXTERNAL.md
 ```
+
+السكربت آمن على النسخ الجزئية: أي submodule غير مسحوب يُتجاوز وتبقى نسخته السابقة كما هي،
+ومجلد `skills/community/` (المختار يدوياً) لا يُلمس أبداً. لإضافة مستودع مجتمعي جديد للنسخ أو للفهرسة
+عدّل قائمتي `COPY_REPOS` و `INDEX_ONLY_REPOS` أعلى السكربت.
 
 ## مهاراتنا الخاصة
 

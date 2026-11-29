@@ -1,40 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات: **397** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات داخل `skills/`: **429** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-## community (27)
-
-مهارات مجتمعية من 8 مستودعات (MIT / Apache-2.0 / CC BY-SA 4.0) — كل مجلد فيه LICENSE و SOURCE.md.
-
-| المهارة | المصدر | الوصف |
-|---|---|---|
-| [ai-seo](skills/community/ai-seo/SKILL.md) | coreyhaines31/marketingskills | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO,… |
-| [content-strategy](skills/community/content-strategy/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writi… |
-| [context-fundamentals](skills/community/context-fundamentals/SKILL.md) | muratcankoylan/Agent-Skills-for-Context-Engineering | This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how attention mechanics work, the U-shaped attention curve, why con… |
-| [copy-editing](skills/community/copy-editing/SKILL.md) | coreyhaines31/marketingskills | When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, … |
-| [copywriting](skills/community/copywriting/SKILL.md) | coreyhaines31/marketingskills | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and ch… |
-| [deploy-to-vercel](skills/community/deploy-to-vercel/SKILL.md) | vercel-labs/agent-skills | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", or "create a preview deployment". |
-| [emails](skills/community/emails/SKILL.md) | coreyhaines31/marketingskills | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's… |
-| [huggingface-gradio](skills/community/huggingface-gradio/SKILL.md) | huggingface/skills | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts. |
-| [huggingface-papers](skills/community/huggingface-papers/SKILL.md) | huggingface/skills | Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Face … |
-| [huggingface-spaces](skills/community/huggingface-spaces/SKILL.md) | huggingface/skills | Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever the … |
-| [humanizer](skills/community/humanizer/SKILL.md) | blader/humanizer | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywh… |
-| [launch](skills/community/launch/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, relea… |
-| [lead-magnets](skills/community/lead-magnets/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactiv… |
-| [marketing-psychology](skills/community/marketing-psychology/SKILL.md) | coreyhaines31/marketingskills | When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversio… |
-| [modern-python](skills/community/modern-python/SKILL.md) | trailofbits/skills | Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black. |
-| [n8n-code-javascript](skills/community/n8n-code-javascript/SKILL.md) | czlonkowski/n8n-skills | Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fixing an error, choosing its mode, making it faster), or when a new one is justified: no native node f… |
-| [n8n-expression-syntax](skills/community/n8n-expression-syntax/SKILL.md) | czlonkowski/n8n-skills | Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, mapping data between nodes, or referencing we… |
-| [n8n-node-configuration](skills/community/n8n-node-configuration/SKILL.md) | czlonkowski/n8n-skills | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node detail levels, or learning common configuration pattern… |
-| [n8n-validation-expert](skills/community/n8n-validation-expert/SKILL.md) | czlonkowski/n8n-skills | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or need help understanding validation results. Also use when as… |
-| [n8n-workflow-patterns](skills/community/n8n-workflow-patterns/SKILL.md) | czlonkowski/n8n-skills | Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow structure, choosing workflow patterns, planning workflow architecture, or asking about webhook processin… |
-| [notebooklm](skills/community/notebooklm/SKILL.md) | PleasePrompto/notebooklm-skill | Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation, library management, persistent auth. Drastically reduced ha… |
-| [pricing](skills/community/pricing/SKILL.md) | coreyhaines31/marketingskills | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, pric… |
-| [react-best-practices](skills/community/react-best-practices/SKILL.md) | vercel-labs/agent-skills | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on task… |
-| [seo-audit](skills/community/seo-audit/SKILL.md) | coreyhaines31/marketingskills | When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titl… |
-| [social](skills/community/social/SKILL.md) | coreyhaines31/marketingskills | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calenda… |
-| [web-design-guidelines](skills/community/web-design-guidelines/SKILL.md) | vercel-labs/agent-skills | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". |
-| [writing-guidelines](skills/community/writing-guidelines/SKILL.md) | vercel-labs/agent-skills | Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check this page against the writing handbook". |
+وهناك **1239** مهارة إضافية من claude-code-templates و ruflo في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
 
 ## muslih (31)
 
@@ -71,6 +39,92 @@
 | [ui-ux-pro-max](skills/muslih/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, desktop: use when designing, building, reviewing or fixing interfaces, layout, color, typography, accessibility, motion, charts, RTL. |
 | [webapp-testing](skills/muslih/webapp-testing/SKILL.md) | Use to test, debug, or screenshot local web apps with Python Playwright: verify UI behavior, capture console logs, check forms and flows (e.g. StationOps, Lovable apps). |
 | [yt-dlp-media](skills/muslih/yt-dlp-media/SKILL.md) | Use when the user wants to download or extract video/audio, subtitles, thumbnails or metadata from a URL with yt-dlp, or convert/trim/merge media with ffmpeg. |
+
+## community (27)
+
+مهارات مجتمعية مختارة — كل مجلد فيه LICENSE و SOURCE.md.
+
+| المهارة | المصدر | الوصف |
+|---|---|---|
+| [ai-seo](skills/community/ai-seo/SKILL.md) | coreyhaines31/marketingskills | When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, G… |
+| [content-strategy](skills/community/content-strategy/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For wr… |
+| [context-fundamentals](skills/community/context-fundamentals/SKILL.md) | muratcankoylan/Agent-Skills-for-Context-Engineering | This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how attention mechanics work, the U-shaped attention curve, why … |
+| [copy-editing](skills/community/copy-editing/SKILL.md) | coreyhaines31/marketingskills | When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveal… |
+| [copywriting](skills/community/copywriting/SKILL.md) | coreyhaines31/marketingskills | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and… |
+| [deploy-to-vercel](skills/community/deploy-to-vercel/SKILL.md) | vercel-labs/agent-skills | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", or "create a preview deployment". |
+| [emails](skills/community/emails/SKILL.md) | coreyhaines31/marketingskills | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, i… |
+| [huggingface-gradio](skills/community/huggingface-gradio/SKILL.md) | huggingface/skills | Build Gradio web UIs and demos in Python. Use when creating, modifying, debugging, or answering questions about Gradio and its capabilities, components, event listeners, or layouts. |
+| [huggingface-papers](skills/community/huggingface-papers/SKILL.md) | huggingface/skills | Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. Use when the user shares a Hugging Fa… |
+| [huggingface-spaces](skills/community/huggingface-spaces/SKILL.md) | huggingface/skills | Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. Use whenever t… |
+| [humanizer](skills/community/humanizer/SKILL.md) | blader/humanizer | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes ever… |
+| [launch](skills/community/launch/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan a product or feature launch, or asks whether it's ready, when to announce, or how to get noticed: Product Hunt, beta and early access, waitlists, release go-to-market, launch checklists, re… |
+| [lead-magnets](skills/community/lead-magnets/SKILL.md) | coreyhaines31/marketingskills | When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interac… |
+| [marketing-psychology](skills/community/marketing-psychology/SKILL.md) | coreyhaines31/marketingskills | When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aver… |
+| [modern-python](skills/community/modern-python/SKILL.md) | trailofbits/skills | Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black. |
+| [n8n-code-javascript](skills/community/n8n-code-javascript/SKILL.md) | czlonkowski/n8n-skills | Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fixing an error, choosing its mode, making it faster), or when a new one is justified: no native nod… |
+| [n8n-expression-syntax](skills/community/n8n-expression-syntax/SKILL.md) | czlonkowski/n8n-skills | Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, mapping data between nodes, or referencing… |
+| [n8n-node-configuration](skills/community/n8n-node-configuration/SKILL.md) | czlonkowski/n8n-skills | Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determining required fields, choosing between get_node detail levels, or learning common configuration patt… |
+| [n8n-validation-expert](skills/community/n8n-validation-expert/SKILL.md) | czlonkowski/n8n-skills | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or need help understanding validation results. Also use when… |
+| [n8n-workflow-patterns](skills/community/n8n-workflow-patterns/SKILL.md) | czlonkowski/n8n-skills | Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow structure, choosing workflow patterns, planning workflow architecture, or asking about webhook proces… |
+| [notebooklm](skills/community/notebooklm/SKILL.md) | PleasePrompto/notebooklm-skill | Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation, library management, persistent auth. Drastically reduced… |
+| [pricing](skills/community/pricing/SKILL.md) | coreyhaines31/marketingskills | When the user wants to set pricing and packaging, or asks what to charge, whether to raise prices, or how to move existing customers: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay, p… |
+| [vercel-react-best-practices](skills/community/react-best-practices/SKILL.md) | vercel-labs/agent-skills | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on t… |
+| [seo-audit](skills/community/seo-audit/SKILL.md) | coreyhaines31/marketingskills | When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and t… |
+| [social](skills/community/social/SKILL.md) | coreyhaines31/marketingskills | When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, cale… |
+| [web-design-guidelines](skills/community/web-design-guidelines/SKILL.md) | vercel-labs/agent-skills | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". |
+| [writing-guidelines](skills/community/writing-guidelines/SKILL.md) | vercel-labs/agent-skills | Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check this page against the writing handbook". |
+
+## external/SuperClaude_Framework (6)
+
+| المهارة | الوصف |
+|---|---|
+| [Confidence Check](skills/external/SuperClaude_Framework/confidence-check/SKILL.md) | Pre-implementation confidence assessment (≥90% required). Use before starting any implementation to verify readiness with duplicate check, architecture compliance, official docs verification, OSS references, and root … |
+| [brainstorm](skills/external/SuperClaude_Framework/superclaude--brainstorm/SKILL.md) | Activate brainstorming mode for collaborative discovery and creative problem-solving. Use when users have vague requests, want to explore ideas, or need requirements discovery. |
+| [deep-research](skills/external/SuperClaude_Framework/superclaude--deep-research/SKILL.md) | Activate deep research mode for systematic investigation. Use when the user asks to research, investigate, explore, or needs current information with citations. |
+| [pm](skills/external/SuperClaude_Framework/superclaude--pm/SKILL.md) | Project management with PDCA cycles, confidence checks, and context persistence. Auto-activates at session start to restore context. Use for task planning, progress tracking, and structured development. |
+| [token-efficiency](skills/external/SuperClaude_Framework/superclaude--token-efficiency/SKILL.md) | Activate ultra-compressed output mode for maximum token efficiency. Use when context is running low, user requests brevity, or dealing with large-scale operations. |
+| [troubleshoot](skills/external/SuperClaude_Framework/superclaude--troubleshoot/SKILL.md) | Systematic troubleshooting with root cause analysis. Use when users report errors, bugs, or unexpected behavior. Never retry without understanding why. |
+
+## external/superpowers (15)
+
+| المهارة | الوصف |
+|---|---|
+| [brainstorming](skills/external/superpowers/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation). |
+| [diagnosing-superpowers](skills/external/superpowers/diagnosing-superpowers/SKILL.md) | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too long", "why is it so expensive", "what … |
+| [dispatching-parallel-agents](skills/external/superpowers/dispatching-parallel-agents/SKILL.md) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
+| [executing-plans](skills/external/superpowers/executing-plans/SKILL.md) | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available |
+| [finishing-a-development-branch](skills/external/superpowers/finishing-a-development-branch/SKILL.md) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
+| [receiving-code-review](skills/external/superpowers/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or bli… |
+| [requesting-code-review](skills/external/superpowers/requesting-code-review/SKILL.md) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| [subagent-driven-development](skills/external/superpowers/subagent-driven-development/SKILL.md) | Use when executing implementation plans with independent tasks in the current session |
+| [systematic-debugging](skills/external/superpowers/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [test-driven-development](skills/external/superpowers/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code |
+| [using-git-worktrees](skills/external/superpowers/using-git-worktrees/SKILL.md) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback |
+| [using-superpowers](skills/external/superpowers/using-superpowers/SKILL.md) | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions |
+| [verification-before-completion](skills/external/superpowers/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertion… |
+| [writing-plans](skills/external/superpowers/writing-plans/SKILL.md) | Use when you have a spec or requirements for a multi-step task, before touching code |
+| [writing-skills](skills/external/superpowers/writing-skills/SKILL.md) | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
+
+## external/ui-ux-pro-max-skill (7)
+
+| المهارة | الوصف |
+|---|---|
+| [banner-design](skills/external/ui-ux-pro-max-skill/banner-design/SKILL.md) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebo… |
+| [brand](skills/external/ui-ux-pro-max-skill/brand/SKILL.md) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. |
+| [design](skills/external/ui-ux-pro-max-skill/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentati… |
+| [design-system](skills/external/ui-ux-pro-max-skill/design-system/SKILL.md) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for desig… |
+| [slides](skills/external/ui-ux-pro-max-skill/slides/SKILL.md) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
+| [ui-styling](skills/external/ui-ux-pro-max-skill/ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementi… |
+| [ui-ux-pro-max](skills/external/ui-ux-pro-max-skill/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, res… |
+
+## anthropic/claude-cookbooks (4)
+
+| المهارة | الوصف |
+|---|---|
+| [cookbook-audit](skills/anthropic/claude-cookbooks/cookbook-audit/SKILL.md) | Audit an Anthropic Cookbook notebook based on a rubric. Use whenever a notebook review or audit is requested. |
+| [analyzing-financial-statements](skills/anthropic/claude-cookbooks/custom_skills-analyzing-financial-statements/SKILL.md) | This skill calculates key financial ratios and metrics from financial statement data for investment analysis |
+| [applying-brand-guidelines](skills/anthropic/claude-cookbooks/custom_skills-applying-brand-guidelines/SKILL.md) | This skill applies consistent corporate branding and styling to all generated documents including colors, fonts, layouts, and messaging |
+| [creating-financial-models](skills/anthropic/claude-cookbooks/custom_skills-creating-financial-models/SKILL.md) | This skill provides an advanced financial modeling suite with DCF analysis, sensitivity testing, Monte Carlo simulations, and scenario planning for investment decisions |
 
 ## anthropic/claude-plugins-official (62)
 
