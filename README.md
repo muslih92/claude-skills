@@ -40,6 +40,12 @@
 | `mcp/playwright-mcp` | خادم MCP من Microsoft للتحكم بالمتصفح عبر Playwright | اختبار واجهات StationOps وتطبيقات Lovable |
 | `mcp/servers` | الخوادم المرجعية الرسمية لـ MCP: filesystem، git، fetch، memory… | أمثلة عند بناء خادم MCP خاص (مثل بوت Telegram) |
 
+## البروتوكولات — `protocols/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `protocols/A2A` | مواصفات بروتوكول Agent2Agent (A2A) من مؤسسة Agentic AI: كيف تتواصل الوكلاء من أنظمة مختلفة وتتبادل المهام عبر Agent Card و JSON-RPC، مع SDK رسمي (`pip install a2a-sdk`) | ربط وكلائنا ببعض (مثل بوت Muslih AI ووكلاء منتجات المؤسسة) — MCP يربط الوكيل بالأدوات، و A2A يربط الوكيل بوكيل آخر |
+
 ## الاستنساخ
 
 ```bash
