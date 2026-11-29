@@ -45,6 +45,7 @@ git commit -am "Update Anthropic submodules" && git push
 كل المهارات مجمّعة كنسخ فعلية في مجلد واحد، والفهرس الكامل في **[SKILLS.md](SKILLS.md)**:
 
 - `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
+- `skills/community/` — مهارات مجتمعية مختارة (الكتابة، التسويق، n8n، Vercel، Hugging Face، NotebookLM…) مع تراخيصها
 - `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
 
 لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).
