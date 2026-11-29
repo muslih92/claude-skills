@@ -14,6 +14,30 @@
 | `anthropics/knowledge-work-plugins` | إضافات المبيعات والتسويق والمالية والقانون والمنشآت الصغيرة | تسويق المؤسسة ومنتجاتها |
 | `anthropics/claude-quickstarts` | قوالب جاهزة: دعم عملاء، تحليل مالي، Computer Use | قواعد لمنتجات SaaS |
 | `anthropics/prompt-eng-interactive-tutorial` | الدورة الرسمية لهندسة الأوامر | تدريب الفريق |
+| `anthropics/claude-code` | مستودع Claude Code الرسمي: سجل التغييرات، أمثلة الإضافات و hooks | متابعة الجديد في كل إصدار ونسخ أمثلة الإضافات |
+| `anthropics/claude-code-action` | GitHub Action يشغّل Claude داخل الـ PRs والـ issues عند ذكر `@claude` | مراجعة تلقائية لطلبات الدمج في StationOps وبقية المستودعات |
+| `anthropics/claude-cookbooks` | وصفات ودفاتر Jupyter للـ API: أدوات، RAG، وكلاء، رؤية | مرجع عند بناء ميزات ذكاء اصطناعي داخل منتجاتنا |
+
+## مستودعات المجتمع — `community/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `community/superpowers` | مكتبة مهارات لسير العمل البرمجي: عصف ذهني، خطة، TDD، تتبّع الأخطاء، تطوير بوكلاء فرعيين | منهجية عمل موحّدة لفريق المطورين |
+| `community/SuperClaude_Framework` | إطار أوامر وشخصيات وأنماط عمل جاهزة لـ Claude Code | أوامر جاهزة للتحليل والتصميم والتنفيذ |
+| `community/claude-code-templates` | أداة `npx claude-code-templates` لتثبيت وكلاء وأوامر و MCP و hooks، مع لوحة متابعة | إعداد سريع لأي مشروع جديد |
+| `community/awesome-claude-code` | قائمة منسّقة بأفضل الأدوات والأوامر والموارد | مرجع للاستكشاف |
+| `community/awesome-claude-code-subagents` | أكثر من 100 وكيل فرعي جاهز حسب التخصص (Laravel، PHP، أمن، DevOps…) | وكلاء متخصصون لـ StationOps (Laravel/PHP) |
+| `community/claude-squad` | تشغيل عدة جلسات Claude Code بالتوازي عبر tmux و git worktrees | عدة مهام في نفس الوقت على مشروع واحد |
+| `community/ruflo` | منصة تنسيق وكلاء متعددين (Swarms) وذاكرة دائمة — الاسم الجديد لـ Claude Flow | مهام كبيرة تحتاج فريق وكلاء |
+| `community/tdd-guard` | hooks تفرض TDD: تمنع كتابة كود بدون اختبار فاشل أولاً (يدعم PHPUnit وJest وpytest…) | ضبط جودة كود StationOps |
+| `community/claudecodeui` | واجهة ويب وجوال لإدارة جلسات Claude Code عن بُعد | متابعة الشغل من الجوال |
+
+## خوادم MCP — `mcp/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `mcp/playwright-mcp` | خادم MCP من Microsoft للتحكم بالمتصفح عبر Playwright | اختبار واجهات StationOps وتطبيقات Lovable |
+| `mcp/servers` | الخوادم المرجعية الرسمية لـ MCP: filesystem، git، fetch، memory… | أمثلة عند بناء خادم MCP خاص (مثل بوت Telegram) |
 
 ## الاستنساخ
 
@@ -35,7 +59,20 @@ git commit -am "Update Anthropic submodules" && git push
 /plugin install telegram@claude-plugins-official
 
 /plugin marketplace add anthropics/knowledge-work-plugins
+
+/plugin marketplace add obra/superpowers-marketplace
+/plugin install superpowers@superpowers-marketplace
+
+/plugin marketplace add ruvnet/ruflo
 ```
+
+```bash
+claude mcp add playwright npx @playwright/mcp@latest   # خادم Playwright MCP
+npx claude-code-templates@latest                        # متصفح القوالب التفاعلي
+```
+
+> **تنبيه:** `anthropics/claude-cookbooks` و `mcp/servers` مستودعات كبيرة. لاستنساخ مستودع واحد فقط:
+> `git submodule update --init --depth 1 community/superpowers`
 
 مهارة launch-your-agent: افتح Claude Code داخل `anthropics/launch-your-agent` وشغّل `/launch-your-agent`.
 
