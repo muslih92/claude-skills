@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات: **366** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات: **369** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-## muslih (27)
+## muslih (30)
 
 | المهارة | الوصف |
 |---|---|
@@ -14,9 +14,11 @@
 | [21st-ui-explore](skills/muslih/21st-ui-explore/SKILL.md) | Explore and compare meaningfully different UI directions grounded in the project's design system and 21st inspiration; use when the user wants options or variants. |
 | [21st-ui-review](skills/muslih/21st-ui-review/SKILL.md) | Review existing UI against project design context, accessibility, responsiveness and interaction quality; audit or safely fix visual defects. |
 | [dashboard-ui-tremor-mantine](skills/muslih/dashboard-ui-tremor-mantine/SKILL.md) | Use when building React dashboards, admin panels, charts, KPI cards or data-heavy forms with Tremor (Tailwind charts) or Mantine (full component library). |
+| [free-dev-learning](skills/muslih/free-dev-learning/SKILL.md) | Use when the user or his team wants free, legal programming books, courses or hands-on build-it-yourself tutorials (incl. Arabic resources) from free-programming-books and build-your-own-x, or a learning plan. |
 | [internal-updates-writer](skills/muslih/internal-updates-writer/SKILL.md) | Use instead of internal-comms for the user's internal communications: 3P updates, status/leadership updates, newsletters, FAQs, incident or project updates, Arabic by default. |
 | [json-canvas](skills/muslih/json-canvas/SKILL.md) | Use when creating or editing JSON Canvas (.canvas) files for Obsidian: mind maps, flowcharts, project boards with nodes, edges, groups and colors (JSON Canvas spec 1.0). |
 | [libreoffice-headless](skills/muslih/libreoffice-headless/SKILL.md) | Use to convert or batch-process office files with LibreOffice headless: docx/xlsx/pptx/odt ↔ PDF, recalc spreadsheets, CSV conversion, printing-ready PDFs, including Arabic documents. |
+| [localsend-transfer](skills/muslih/localsend-transfer/SKILL.md) | Use when sharing files between the user's devices over the local network with LocalSend (no internet/cloud), setting it up, troubleshooting discovery, or scripting transfers via its REST protocol. |
 | [magicui-effects](skills/muslih/magicui-effects/SKILL.md) | Use when adding animated, eye-catching React components (hero sections, landing pages, marquees, shimmer buttons, globes, number tickers) via Magic UI. |
 | [muapi-brand-kit](skills/muslih/muapi-brand-kit/SKILL.md) | Generate a cohesive brand visual kit: two logo concepts, color moodboard, pattern, palette and typography pairings via muapi.ai. |
 | [muapi-design-guide](skills/muslih/muapi-design-guide/SKILL.md) | Create a brand design guide: color palette card, typography sheet, UI kit preview and real-world mockups via muapi.ai. |
@@ -26,6 +28,7 @@
 | [muapi-youtube-thumbnail](skills/muslih/muapi-youtube-thumbnail/SKILL.md) | Design a high-CTR YouTube thumbnail image with overlay-text and placement guidance via muapi.ai. |
 | [obsidian-cli-tools](skills/muslih/obsidian-cli-tools/SKILL.md) | Use to operate Obsidian vaults from the terminal: Obsidian CLI (notes, search, tasks, plugin/theme dev), Obsidian Headless `ob` (Sync/Publish), Defuddle web-to-Markdown, Knap templates. |
 | [obsidian-notes-bases](skills/muslih/obsidian-notes-bases/SKILL.md) | Use when writing or editing Obsidian notes (.md) or Bases (.base): wikilinks, embeds, callouts, properties, tags, Bases filters/formulas/views, and Minimal theme cssclasses. |
+| [ollama-local-llm](skills/muslih/ollama-local-llm/SKILL.md) | Use when running or integrating local/open LLMs with Ollama: install, pull/run models, REST API, OpenAI/Anthropic-compatible endpoints, Modelfiles, embeddings, or pointing Claude Code at Ollama. |
 | [open-source-creative-tools](skills/muslih/open-source-creative-tools/SKILL.md) | Use when automating or setting up OBS Studio (recording/streaming via obs-websocket), GIMP or Krita (batch image edits, scripting), or Jellyfin (self-hosted media server API). |
 | [satr-leads](skills/muslih/satr-leads/SKILL.md) | صياد العملاء من سطر. يدوّر لك على عملاء من قوقل ماب، ويختار اللي يحتاجون خدمتك أكثر، ويكتب لكل واحد رسالة واتساب أو إيميل فيها شي حقيقي من صفحته، ويصمّم عينة باسمه، ويتابع معك الردود لين ينحجز الموعد. ما يرسل شي بنفسه… |
 | [tailwind-daisyui](skills/muslih/tailwind-daisyui/SKILL.md) | Use when styling any web UI with Tailwind CSS v4 and/or daisyUI v5 classes, themes, RTL Arabic layouts, or quick HTML prototypes. |
