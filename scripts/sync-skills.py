@@ -35,6 +35,9 @@ COPY_REPOS = {
     "creative/hallmark": None,
     "creative/hyperframes": ["skills", ".claude/skills"],
     "creative/remotion": ["packages/skills/skills"],
+    # ui/: only the user-facing skills; the repos' .agents/.claude skills are for their own maintainers
+    "ui/shadcn-ui": ["skills"],
+    "ui/playwright": ["packages/playwright-core/src/tools/skills"],
 }
 INDEX_ONLY_REPOS = ["community/claude-code-templates", "community/ruflo", "creative/open-design"]
 
