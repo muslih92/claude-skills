@@ -57,6 +57,19 @@
 | `creative/hyperframes` | إطار HeyGen لتحويل HTML و CSS و JS إلى فيديو MP4، مع مهارات للوكلاء | فيديوهات إعلانية وتعليمية بالكود |
 | `creative/remotion` | إنشاء فيديو برمجياً بـ React، مع مهاراته الرسمية (14 مهارة) | فيديوهات بيانات وتقارير متحركة |
 
+## مكتبات الواجهات والاختبار — `ui/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `ui/shadcn-ui` | مكونات shadcn/ui (Radix + Tailwind) مع مهارتيها الرسميتين: shadcn و migrate-radix-to-base | أساس واجهات React في منتجات المؤسسة |
+| `ui/motion` | مكتبة Motion (سابقاً Framer Motion) للحركة في React و JS | حركات الواجهات والانتقالات |
+| `ui/lucide` | مكتبة أيقونات Lucide (SVG مفتوحة) | الأيقونات الموحّدة — نفس أيقونات تصاميم StationOps |
+| `ui/dnd-kit` | السحب والإفلات في React | لوحات المهام وترتيب العناصر |
+| `ui/recharts` | رسوم بيانية لـ React مبنية على D3 | لوحات المؤشرات والتقارير |
+| `ui/penpot` | أداة تصميم مفتوحة المصدر بديلة لـ Figma | تصميم ذاتي الاستضافة بدون اشتراك |
+| `ui/axe-core` | محرك فحص إمكانية الوصول (Accessibility) | فحص التباين والملصقات قبل التسليم |
+| `ui/playwright` | إطار اختبار المتصفح، مع 3 مهارات رسمية: playwright-cli و component-testing و trace | الاختبار الآلي لـ StationOps وتطبيقات Lovable |
+
 ## البروتوكولات — `protocols/`
 
 | المجلد | المحتوى | الاستخدام لدينا |
@@ -108,7 +121,7 @@ npx claude-code-templates@latest                        # متصفح القوا�
 - `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
 - `skills/community/` — مهارات مجتمعية مختارة (الكتابة، التسويق، n8n، Vercel، Hugging Face، NotebookLM…) مع تراخيصها
 - `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
-- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max و Remotion و HyperFrames و unslop و hallmark و anidoodle و papercraft (مع LICENSE و SOURCE.md)
+- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max و Remotion و HyperFrames و unslop و hallmark و anidoodle و papercraft و shadcn و Playwright (مع LICENSE و SOURCE.md)
 - **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)** — فهرس بأكثر من 1500 مهارة من claude-code-templates و ruflo و open-design، بروابط مباشرة للمصدر (لم تُنسخ لحجمها الكبير)
 
 لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).

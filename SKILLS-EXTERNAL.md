@@ -1,10 +1,10 @@
 # فهرس المهارات الخارجية
 
-إجمالي: **1555** مهارة من مستودعات كبيرة جداً لا تُنسخ داخل `skills/` — الروابط تفتح الملف في مستودعه الأصلي.
+إجمالي: **1554** مهارة من مستودعات كبيرة جداً لا تُنسخ داخل `skills/` — الروابط تفتح الملف في مستودعه الأصلي.
 يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`. لتثبيت مهارة: انسخ مجلدها من الـ submodule إلى `~/.claude/skills/`.
 
 <!-- repo:community/claude-code-templates -->
-## community/claude-code-templates (851)
+## community/claude-code-templates (850)
 
 المصدر: https://github.com/davila7/claude-code-templates — مثبّت على `89e3690`
 
@@ -835,7 +835,6 @@
 | [react-state-management](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/react-state-management/SKILL.md) | web-development | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state mana… |
 | [roier-seo](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/roier-seo/SKILL.md) | web-development | Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/performance/accessibility scores, and automatically implements f… |
 | [segment-cdp](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/segment-cdp/SKILL.md) | web-development | Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Protocols, identity resolution, destinations configuration, … |
-| [shadcn](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shadcn/SKILL.md) | web-development | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems. |
 | [shopify-apps](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shopify-apps/SKILL.md) | web-development | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, a… |
 | [shopify-development](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shopify-development/SKILL.md) | web-development | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "checkout extension", "admin extension", … |
 | [sveltekit](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/sveltekit/SKILL.md) | web-development | Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework. |

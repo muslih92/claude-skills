@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات داخل `skills/`: **462** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات داخل `skills/`: **467** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-وهناك **1555** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
+وهناك **1554** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
 
 ## muslih (31)
 
@@ -123,6 +123,14 @@
 |---|---|
 | [papercraft](skills/external/papercraft/papercraft/SKILL.md) | - Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a vil… |
 
+## external/playwright (3)
+
+| المهارة | الوصف |
+|---|---|
+| [playwright-cli](skills/external/playwright/tools--playwright-cli/SKILL.md) | Automate browser interactions, test web pages and work with Playwright tests. |
+| [playwright-component-testing](skills/external/playwright/tools--playwright-component-testing/SKILL.md) | Set up component testing with Playwright using a story gallery — scaffold stories and a gallery dev page driven by the built-in mount fixture, no dedicated component-testing runtime. Use when asked to test React or Vu… |
+| [playwright-trace](skills/external/playwright/tools--playwright-trace/SKILL.md) | Inspect Playwright trace files from the command line — list actions, view requests, console, errors, snapshots and screenshots. |
+
 ## external/remotion (14)
 
 | المهارة | الوصف |
@@ -141,6 +149,13 @@
 | [remotion-saas](skills/external/remotion/skills--remotion-saas/SKILL.md) | Build an app with Remotion |
 | [remotion-studio](skills/external/remotion/skills--remotion-studio/SKILL.md) | Preview a Remotion video |
 | [remotion-upgrade](skills/external/remotion/skills--remotion-upgrade/SKILL.md) | Upgrade Remotion, and related packages |
+
+## external/shadcn-ui (2)
+
+| المهارة | الوصف |
+|---|---|
+| [migrate-radix-to-base](skills/external/shadcn-ui/migrate-radix-to-base/SKILL.md) | Migrates React projects and components from Radix UI to Base UI. Use when asked to migrate from radix, move to base-ui, convert radix primitives, or switch a shadcn project's base library. Handles single components ("… |
+| [shadcn](skills/external/shadcn-ui/shadcn/SKILL.md) | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working w… |
 
 ## external/superpowers (15)
 
