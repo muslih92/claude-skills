@@ -21,10 +21,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "skills"
-SKIP_PARTS = {"node_modules", ".git", "template", "templates"}
+SKIP_PARTS = {"node_modules", ".git", "template", "templates", "tests", "fixtures"}
 
-COPY_REPOS = ["community/superpowers", "community/SuperClaude_Framework", "community/ui-ux-pro-max-skill"]
-INDEX_ONLY_REPOS = ["community/claude-code-templates", "community/ruflo"]
+# path -> folders inside the repo to take skills from (None = whole repo).
+# A skill name is copied once across these repos (first wins); the index skips names already in skills/.
+COPY_REPOS = {
+    "community/superpowers": None,
+    "community/SuperClaude_Framework": None,
+    "community/ui-ux-pro-max-skill": None,
+    "creative/anidoodle": None,
+    "creative/papercraft": None,
+    "creative/unslop": None,
+    "creative/hallmark": None,
+    "creative/hyperframes": ["skills", ".claude/skills"],
+    "creative/remotion": ["packages/skills/skills"],
+}
+INDEX_ONLY_REPOS = ["community/claude-code-templates", "community/ruflo", "creative/open-design"]
 
 
 def frontmatter(p: Path):
@@ -63,24 +75,40 @@ def checked_out(repo_dir: Path) -> bool:
     return repo_dir.is_dir() and any(repo_dir.iterdir())
 
 
-def skill_files(repo_dir: Path):
-    for sk in sorted(repo_dir.rglob("SKILL.md")):
-        if not (SKIP_PARTS & set(sk.relative_to(repo_dir).parts)):
-            yield sk
+def skill_files(repo_dir: Path, include=None):
+    roots = [repo_dir / i for i in include] if include else [repo_dir]
+    for root in roots:
+        if not root.is_dir():
+            continue
+        for sk in sorted(root.rglob("SKILL.md")):
+            if not (SKIP_PARTS & set(sk.relative_to(repo_dir).parts)):
+                yield sk
 
 
-def copy_repo(repo_dir: Path, dest_root: Path):
+def names_in_out(exclude: Path = None):
+    """Names of every skill already in skills/ (optionally ignoring one folder)."""
+    out = set()
+    for sk in OUT.rglob("SKILL.md"):
+        if exclude and exclude in sk.parents:
+            continue
+        out.add(frontmatter(sk)[0])
+    return out
+
+
+def copy_repo(repo_dir: Path, dest_root: Path, include=None, seen=None):
     """Replace dest_root with the repo's current skills. Skips repos that aren't checked out."""
     if not checked_out(repo_dir):
         print(f"  skip (not checked out, kept old copy): {repo_dir.relative_to(ROOT)}")
         return
+    names = seen if seen is not None else set()
     if dest_root.exists():
         shutil.rmtree(dest_root)
-    count, names = 0, set()
-    for sk in skill_files(repo_dir):
+    count, dup = 0, 0
+    for sk in skill_files(repo_dir, include):
         dest = dest_root / slug_for(sk.parent, repo_dir)
         name = frontmatter(sk)[0]
-        if dest.exists() or name in names:  # same skill shipped in several places — keep the first
+        if dest.exists() or name in names:  # duplicate inside the repo or already in skills/ — keep the first
+            dup += 1
             continue
         names.add(name)
         shutil.copytree(sk.parent, dest, symlinks=False,
@@ -94,7 +122,7 @@ def copy_repo(repo_dir: Path, dest_root: Path):
         sha = subprocess.check_output(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], text=True).strip()
         url = submodule_urls().get(repo_dir.relative_to(ROOT).as_posix(), "")
         (dest_root / "SOURCE.md").write_text(f"Source: {url}\nCommit: {sha}\n", encoding="utf-8")
-    print(f"  {repo_dir.relative_to(ROOT)}: {count} skills")
+    print(f"  {repo_dir.relative_to(ROOT)}: {count} skills" + (f" ({dup} duplicates skipped)" if dup else ""))
 
 
 def submodule_urls():
@@ -108,6 +136,7 @@ def external_index(urls):
     path = ROOT / "SKILLS-EXTERNAL.md"
     old = path.read_text(encoding="utf-8") if path.exists() else ""
     sections, total = [], 0
+    global_seen = names_in_out()
     for rel in INDEX_ONLY_REPOS:
         repo_dir = ROOT / rel
         mark = f"<!-- repo:{rel} -->"
@@ -120,11 +149,12 @@ def external_index(urls):
             continue
         sha = subprocess.check_output(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], text=True).strip()
         base = f"{urls[rel]}/blob/{sha}"
-        seen, rows = set(), []
+        seen, rows, dup = set(global_seen), [], 0
         # shortest path first so duplicates keep the canonical copy
         for sk in sorted(skill_files(repo_dir), key=lambda p: (len(p.parts), str(p))):
             n, d = frontmatter(sk)
             if n in seen:
+                dup += 1
                 continue
             seen.add(n)
             relp = sk.relative_to(repo_dir)
@@ -137,7 +167,8 @@ def external_index(urls):
                  "| المهارة | التصنيف | الوصف |", "|---|---|---|"]
         lines += [f"| [{n}]({u}) | {c} | {short(d, 180)} |" for c, n, d, u in rows]
         sections.append("\n".join(lines) + "\n")
-        print(f"  {rel}: {len(rows)} skills indexed")
+        global_seen |= {r[1] for r in rows}
+        print(f"  {rel}: {len(rows)} skills indexed" + (f" ({dup} duplicates skipped)" if dup else ""))
     head = ["# فهرس المهارات الخارجية", "",
             f"إجمالي: **{total}** مهارة من مستودعات كبيرة جداً لا تُنسخ داخل `skills/` — الروابط تفتح الملف في مستودعه الأصلي.",
             "يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`. لتثبيت مهارة: انسخ مجلدها من الـ submodule إلى `~/.claude/skills/`.", ""]
@@ -169,7 +200,7 @@ def main_index(ext_total):
     total = sum(len(v) for v in groups.values())
     lines = ["# فهرس المهارات", "",
              f"إجمالي المهارات داخل `skills/`: **{total}** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.", "",
-             f"وهناك **{ext_total}** مهارة إضافية من claude-code-templates و ruflo في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.", ""]
+             f"وهناك **{ext_total}** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.", ""]
     for g in sorted(groups, key=order):
         rows = sorted(groups[g], key=lambda x: x[3])
         lines += [f"## {g} ({len(rows)})", ""]
@@ -192,8 +223,12 @@ def main():
         if repo_dir.is_dir():
             copy_repo(repo_dir, OUT / "anthropic" / repo_dir.name)
     print("community (copied)")
-    for rel in COPY_REPOS:
-        copy_repo(ROOT / rel, OUT / "external" / Path(rel).name)
+    external_seen = set()  # a skill name is copied once across all external repos (first repo wins)
+    for rel, include in COPY_REPOS.items():
+        dest = OUT / "external" / Path(rel).name
+        if not checked_out(ROOT / rel):  # keep its old copy and reserve its names
+            external_seen |= names_in_out() & {frontmatter(p)[0] for p in dest.rglob("SKILL.md")} if dest.exists() else set()
+        copy_repo(ROOT / rel, dest, include, external_seen)
     for extra in sys.argv[1:]:
         for sk in sorted(Path(extra).glob("*/SKILL.md")):
             shutil.copytree(sk.parent, OUT / "muslih" / sk.parent.name, dirs_exist_ok=True)
