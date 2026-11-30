@@ -40,6 +40,23 @@
 | `mcp/playwright-mcp` | خادم MCP من Microsoft للتحكم بالمتصفح عبر Playwright | اختبار واجهات StationOps وتطبيقات Lovable |
 | `mcp/servers` | الخوادم المرجعية الرسمية لـ MCP: filesystem، git، fetch، memory… | أمثلة عند بناء خادم MCP خاص (مثل بوت Telegram) |
 
+## إبداع وتصميم وفيديو — `creative/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `creative/three.js` | مكتبة الرسوم ثلاثية الأبعاد للويب | مشاهد 3D في صفحات المنتجات والعروض |
+| `creative/anidoodle` | مهارة رسم وتحريك بالكود: رسوم وأفلام وشرح وفن تفاعلي في 32 أسلوباً مع تعليق صوتي وترجمة | فيديوهات شرح للمنتجات ومحتوى LinkedIn |
+| `creative/papercraft` | مهارة بأسلوب الورق المجسّم المنبثق: ألعاب ومشاهد وصفحات وفيديو (16:9 و 9:16) | مواد تسويقية بطابع مميز |
+| `creative/mg-styles-15` | 15 أسلوب موشن جرافيك، لكل واحد فيلم 10 ثوانٍ مع البرومبت والكود الكامل | مرجع أساليب لفيديوهات الموشن |
+| `creative/lottie-web` | مشغّل رسوم Lottie (After Effects → JSON) في الويب | حركات خفيفة داخل التطبيقات والمواقع |
+| `creative/rembg` | أداة Python لإزالة خلفية الصور محلياً | صور المنتجات والبنرات بدون خدمات مدفوعة |
+| `creative/unslop` | مهارة تحوّل الواجهة «المولّدة بالذكاء الاصطناعي» إلى تصميم له شخصية | تحسين واجهات Lovable و StationOps |
+| `creative/hallmark` | مهارة تصميم صفحات جديدة لا تبدو مولّدة، مع فحص في متصفح حقيقي (من Together AI) | صفحات هبوط المنتجات |
+| `creative/open-design` | مساحة عمل تصميم بالذكاء الاصطناعي: مهارات وقوالب وأنظمة تصميم (مفهرسة في SKILLS-EXTERNAL.md) | قوالب تصميم جاهزة |
+| `creative/mcp-for-blender` | خادم MCP يربط Claude ببرنامج Blender للنمذجة ثلاثية الأبعاد | نماذج 3D بالأوامر |
+| `creative/hyperframes` | إطار HeyGen لتحويل HTML و CSS و JS إلى فيديو MP4، مع مهارات للوكلاء | فيديوهات إعلانية وتعليمية بالكود |
+| `creative/remotion` | إنشاء فيديو برمجياً بـ React، مع مهاراته الرسمية (14 مهارة) | فيديوهات بيانات وتقارير متحركة |
+
 ## البروتوكولات — `protocols/`
 
 | المجلد | المحتوى | الاستخدام لدينا |
@@ -91,8 +108,8 @@ npx claude-code-templates@latest                        # متصفح القوا�
 - `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
 - `skills/community/` — مهارات مجتمعية مختارة (الكتابة، التسويق، n8n، Vercel، Hugging Face، NotebookLM…) مع تراخيصها
 - `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
-- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max (مع LICENSE و SOURCE.md)
-- **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)** — فهرس بأكثر من 1200 مهارة من claude-code-templates و ruflo، بروابط مباشرة للمصدر (لم تُنسخ لحجمها الكبير)
+- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max و Remotion و HyperFrames و unslop و hallmark و anidoodle و papercraft (مع LICENSE و SOURCE.md)
+- **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)** — فهرس بأكثر من 1500 مهارة من claude-code-templates و ruflo و open-design، بروابط مباشرة للمصدر (لم تُنسخ لحجمها الكبير)
 
 لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).
 

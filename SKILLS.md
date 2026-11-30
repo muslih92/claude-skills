@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات داخل `skills/`: **429** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات داخل `skills/`: **462** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-وهناك **1239** مهارة إضافية من claude-code-templates و ruflo في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
+وهناك **1555** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
 
 ## muslih (31)
 
@@ -85,6 +85,63 @@
 | [token-efficiency](skills/external/SuperClaude_Framework/superclaude--token-efficiency/SKILL.md) | Activate ultra-compressed output mode for maximum token efficiency. Use when context is running low, user requests brevity, or dealing with large-scale operations. |
 | [troubleshoot](skills/external/SuperClaude_Framework/superclaude--troubleshoot/SKILL.md) | Systematic troubleshooting with root cause analysis. Use when users report errors, bugs, or unexpected behavior. Never retry without understanding why. |
 
+## external/anidoodle (1)
+
+| المهارة | الوصف |
+|---|---|
+| [anidoodle](skills/external/anidoodle/anidoodle/SKILL.md) | Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson. |
+
+## external/hallmark (1)
+
+| المهارة | الوصف |
+|---|---|
+| [hallmark](skills/external/hallmark/hallmark/SKILL.md) | Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark,… |
+
+## external/hyperframes (15)
+
+| المهارة | الوصف |
+|---|---|
+| [captions-overlay](skills/external/hyperframes/captions-overlay/SKILL.md) | Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up … |
+| [changelog-video](skills/external/hyperframes/changelog-video/SKILL.md) | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest m… |
+| [cut-the-curve](skills/external/hyperframes/cut-the-curve/SKILL.md) | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades… |
+| [figma](skills/external/hyperframes/figma/SKILL.md) | Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the pers… |
+| [hyperframes](skills/external/hyperframes/hyperframes/SKILL.md) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Hold… |
+| [hyperframes-cli](skills/external/hyperframes/hyperframes-cli/SKILL.md) | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures. |
+| [hyperframes-registry](skills/external/hyperframes/hyperframes-registry/SKILL.md) | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any name… |
+| [media-use](skills/external/hyperframes/media-use/SKILL.md) | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and m… |
+| [motion-doctrine](skills/external/hyperframes/motion-doctrine/SKILL.md) | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slid… |
+| [oversized-cursor](skills/external/hyperframes/oversized-cursor/SKILL.md) | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with… |
+| [remotion-to-hyperframes](skills/external/hyperframes/remotion-to-hyperframes/SKILL.md) | Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders fro… |
+| [reverse-any-video](skills/external/hyperframes/reverse-any-video/SKILL.md) | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicat… |
+| [seam-craft](skills/external/hyperframes/seam-craft/SKILL.md) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.… |
+| [slideshow](skills/external/hyperframes/slideshow/SKILL.md) | Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the per… |
+| [style-sampling](skills/external/hyperframes/style-sampling/SKILL.md) | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for "an episode of", "in the style of", "sa… |
+
+## external/papercraft (1)
+
+| المهارة | الوصف |
+|---|---|
+| [papercraft](skills/external/papercraft/papercraft/SKILL.md) | - Builds games, interactive scenes, web pages, animations and videos (any format: 16:9, a vertical 9:16 Reel, square, 4K) in a handcrafted pop-up book papercraft style, for any subject (a Mars base, a reef city, a vil… |
+
+## external/remotion (14)
+
+| المهارة | الوصف |
+|---|---|
+| [remotion-best-practices](skills/external/remotion/skills--remotion-best-practices/SKILL.md) | Router for all Remotion skills |
+| [remotion-captions](skills/external/remotion/skills--remotion-captions/SKILL.md) | Transcribing, displaying and animating captions |
+| [remotion-create](skills/external/remotion/skills--remotion-create/SKILL.md) | Create a new Remotion video |
+| [remotion-docs](skills/external/remotion/skills--remotion-docs/SKILL.md) | Search Remotion documentation |
+| [remotion-elements](skills/external/remotion/skills--remotion-elements/SKILL.md) | Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx r… |
+| [remotion-interactivity](skills/external/remotion/skills--remotion-interactivity/SKILL.md) | Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup. |
+| [remotion-license](skills/external/remotion/skills--remotion-license/SKILL.md) | Find Remotion license information, FAQs, terms, and where to buy a license. |
+| [remotion-maps](skills/external/remotion/skills--remotion-maps/SKILL.md) | Remotion Map animation knowledge |
+| [remotion-markup](skills/external/remotion/skills--remotion-markup/SKILL.md) | Content, animation and effects best practices |
+| [remotion-multimedia](skills/external/remotion/skills--remotion-multimedia/SKILL.md) | Interacting with Mediabunny |
+| [remotion-render](skills/external/remotion/skills--remotion-render/SKILL.md) | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
+| [remotion-saas](skills/external/remotion/skills--remotion-saas/SKILL.md) | Build an app with Remotion |
+| [remotion-studio](skills/external/remotion/skills--remotion-studio/SKILL.md) | Preview a Remotion video |
+| [remotion-upgrade](skills/external/remotion/skills--remotion-upgrade/SKILL.md) | Upgrade Remotion, and related packages |
+
 ## external/superpowers (15)
 
 | المهارة | الوصف |
@@ -116,6 +173,12 @@
 | [slides](skills/external/ui-ux-pro-max-skill/slides/SKILL.md) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. |
 | [ui-styling](skills/external/ui-ux-pro-max-skill/ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementi… |
 | [ui-ux-pro-max](skills/external/ui-ux-pro-max-skill/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, res… |
+
+## external/unslop (1)
+
+| المهارة | الوصف |
+|---|---|
+| [unslop](skills/external/unslop/unslop/SKILL.md) | Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that ord… |
 
 ## anthropic/claude-cookbooks (4)
 

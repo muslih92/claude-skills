@@ -68,3 +68,39 @@
 [submodule "protocols/A2A"]
 	path = protocols/A2A
 	url = https://github.com/a2aproject/A2A.git
+[submodule "creative/three.js"]
+	path = creative/three.js
+	url = https://github.com/mrdoob/three.js.git
+[submodule "creative/anidoodle"]
+	path = creative/anidoodle
+	url = https://github.com/alexgreensh/anidoodle.git
+[submodule "creative/papercraft"]
+	path = creative/papercraft
+	url = https://github.com/xikhar/papercraft.git
+[submodule "creative/mg-styles-15"]
+	path = creative/mg-styles-15
+	url = https://github.com/Vincentwei1021/mg-styles-15.git
+[submodule "creative/lottie-web"]
+	path = creative/lottie-web
+	url = https://github.com/airbnb/lottie-web.git
+[submodule "creative/rembg"]
+	path = creative/rembg
+	url = https://github.com/danielgatis/rembg.git
+[submodule "creative/unslop"]
+	path = creative/unslop
+	url = https://github.com/heydamir/unslop.git
+[submodule "creative/hallmark"]
+	path = creative/hallmark
+	url = https://github.com/Nutlope/hallmark.git
+[submodule "creative/open-design"]
+	path = creative/open-design
+	url = https://github.com/nexu-io/open-design.git
+[submodule "creative/mcp-for-blender"]
+	path = creative/mcp-for-blender
+	url = https://github.com/ahujasid/mcp-for-blender.git
+[submodule "creative/hyperframes"]
+	path = creative/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "creative/remotion"]
+	path = creative/remotion
+	url = https://github.com/remotion-dev/remotion.git
