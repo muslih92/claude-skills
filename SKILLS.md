@@ -1,8 +1,8 @@
 # فهرس المهارات
 
-إجمالي المهارات داخل `skills/`: **467** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
+إجمالي المهارات داخل `skills/`: **506** — يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`.
 
-وهناك **1554** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
+وهناك **1550** مهارة إضافية من claude-code-templates و ruflo و open-design في **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)**.
 
 ## muslih (31)
 
@@ -91,6 +91,44 @@
 |---|---|
 | [anidoodle](skills/external/anidoodle/anidoodle/SKILL.md) | Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson. |
 
+## external/chrome-devtools-mcp (8)
+
+| المهارة | الوصف |
+|---|---|
+| [a11y-debugging](skills/external/chrome-devtools-mcp/a11y-debugging/SKILL.md) | Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast. |
+| [chrome-devtools](skills/external/chrome-devtools-mcp/chrome-devtools/SKILL.md) | Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests. This … |
+| [chrome-devtools-cli](skills/external/chrome-devtools-mcp/chrome-devtools-cli/SKILL.md) | Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome DevTools via CLI. |
+| [cookie-debugging](skills/external/chrome-devtools-mcp/cookie-debugging/SKILL.md) | Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance. Use when diagnosing 401/403 errors, authentication redirects, session expir… |
+| [debug-optimize-lcp](skills/external/chrome-devtools-mcp/debug-optimize-lcp/SKILL.md) | Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to u… |
+| [inspect-in-devtools](skills/external/chrome-devtools-mcp/inspect-in-devtools/SKILL.md) | Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/network requests/panels to the user, inspecting the user's current DevTools selection, and addressing … |
+| [memory-leak-debugging](skills/external/chrome-devtools-mcp/memory-leak-debugging/SKILL.md) | Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, compare, or inspect heap snapshots with Chrome DevTools MCP memory to… |
+| [troubleshooting](skills/external/chrome-devtools-mcp/troubleshooting/SKILL.md) | Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_page fail, or when the server initialization fails. |
+
+## external/figma-mcp-server-guide (20)
+
+| المهارة | الوصف |
+|---|---|
+| [figma-3d-transforms](skills/external/figma-mcp-server-guide/figma-3d-transforms/SKILL.md) | Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into the third dimension — "make it 3D", "add d… |
+| [figma-code-connect](skills/external/figma-mcp-server-guide/figma-code-connect/SKILL.md) | Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/updat… |
+| [figma-code-workflows](skills/external/figma-mcp-server-guide/figma-code-workflows/SKILL.md) | Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews.… |
+| [figma-create-new-file](skills/external/figma-mcp-server-guide/figma-create-new-file/SKILL.md) | Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call. |
+| [figma-design-to-code](skills/external/figma-mcp-server-guide/figma-design-to-code/SKILL.md) | **MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design … |
+| [figma-generate-design](skills/external/figma-mcp-server-guide/figma-generate-design/SKILL.md) | Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take… |
+| [figma-generate-diagram](skills/external/figma-mcp-server-guide/figma-generate-diagram/SKILL.md) | MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, re… |
+| [figma-generate-library](skills/external/figma-mcp-server-guide/figma-generate-library/SKILL.md) | Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and var… |
+| [figma-generative-plugins](skills/external/figma-mcp-server-guide/figma-generative-plugins/SKILL.md) | **MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or extend a reusable generative Figma plugin. |
+| [figma-implement-motion](skills/external/figma-mcp-server-guide/figma-implement-motion/SKILL.md) | Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions "implement this motion", "add animation from Figma", "animate t… |
+| [figma-shaders](skills/external/figma-mcp-server-guide/figma-shaders/SKILL.md) | **MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks to create, author, change, fix, or iterate on a shader effect, shader fill, custom effect, custom … |
+| [figma-spec](skills/external/figma-mcp-server-guide/figma-spec/SKILL.md) | This skill is required to create, read, edit, review, or comment on Figma specs. You must read it when working on a PRD, brief, RFC or any kind of document in either a standalone Figma spec or a Figma spec embedded in… |
+| [figma-swiftui](skills/external/figma-mcp-server-guide/figma-swiftui/SKILL.md) | SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / to… |
+| [figma-use](skills/external/figma-mcp-server-guide/figma-use/SKILL.md) | **MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger … |
+| [figma-use-figjam](skills/external/figma-mcp-server-guide/figma-use-figjam/SKILL.md) | Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and adding, replacing, or generating images and vectors. Load it alongside `figma-use` when calling `use… |
+| [figma-use-motion](skills/external/figma-mcp-server-guide/figma-use-motion/SKILL.md) | Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing,… |
+| [figma-use-slides](skills/external/figma-mcp-server-guide/figma-use-slides/SKILL.md) | Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing Design frames, adding and organizing slides, writing speaker notes, generating artwork, and fixing… |
+| [figma-weave-workflows](skills/external/figma-mcp-server-guide/figma-weave-workflows/SKILL.md) | Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those tools assume. NOT for running a buil… |
+| [generate-project-plan](skills/external/figma-mcp-server-guide/workflow-skills--generate-project-plan/SKILL.md) | Generate a FigJam project plan board from a PRD plus codebase context. Interactive flow: research → propose sections → per-section deep research → per-section content + block-shape proposal → create FigJam → skeleton … |
+| [video-interaction-mapper](skills/external/figma-mcp-server-guide/workflow-skills--video-interaction-mapper/SKILL.md) | This skill should be used when the user asks to analyze a UI screen recording and map interaction states into Figma. Trigger for requests such as "put video frames in Figma", "extract states from my recording", "map i… |
+
 ## external/hallmark (1)
 
 | المهارة | الوصف |
@@ -156,6 +194,22 @@
 |---|---|
 | [migrate-radix-to-base](skills/external/shadcn-ui/migrate-radix-to-base/SKILL.md) | Migrates React projects and components from Radix UI to Base UI. Use when asked to migrate from radix, move to base-ui, convert radix primitives, or switch a shadcn project's base library. Handles single components ("… |
 | [shadcn](skills/external/shadcn-ui/shadcn/SKILL.md) | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working w… |
+
+## external/stripe-ai (11)
+
+| المهارة | الوصف |
+|---|---|
+| [connect-recommend](skills/external/stripe-ai/plugin--connect-recommend/SKILL.md) | - Use this skill when the user asks about Stripe Connect configuration, charge patterns, Dashboard access, or how to get started with Connect, is building a marketplace, platform, multi-vendor store, gig platform, or … |
+| [connect-required-verification-information](skills/external/stripe-ai/plugin--connect-required-verification-information/SKILL.md) | - Use this skill when the user asks what information a Stripe Connect connected account must provide for verification, onboarding, KYC, or account requirements; when they need to compare requirements between connected… |
+| [metronome](skills/external/stripe-ai/plugin--metronome/SKILL.md) | - Guides Metronome usage-based billing integration decisions — event ingestion (single and batch, idempotency, billable metrics), contract design (rate cards, overrides, dimensional pricing, products), invoicing lifec… |
+| [stripe-apps](skills/external/stripe-ai/plugin--stripe-apps/SKILL.md) | - Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides. Use for custom Stripe Dashboard UI, stripe-app.yaml, @stripe/ui-extension-sdk, @stripe/extensibility-sdk, sc… |
+| [stripe-best-practices](skills/external/stripe-ai/plugin--stripe-best-practices/SKILL.md) | - Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API selection (Checkout Sessions vs PaymentIntents), Connect platform setup … |
+| [stripe-bfcm-dashboard](skills/external/stripe-ai/plugin--stripe-bfcm-dashboard/SKILL.md) | - Builds a Black Friday and Cyber Monday (BFCM) season dashboard of payments, customers, and recurring revenue from the connected Stripe MCP account, as a hosted dashboard or artifact where the agent's tools support o… |
+| [stripe-directory](skills/external/stripe-ai/plugin--stripe-directory/SKILL.md) | - Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to pay, donate, subscribe, book, provision, or integrate with them. Dire… |
+| [stripe-docs](skills/external/stripe-ai/plugin--stripe-docs/SKILL.md) | - Use when the user or agent needs to read, search, or look up Stripe documentation or API reference. Prefer this over curl or WebFetch for any docs.stripe.com content. Use to fetch gated documentation. |
+| [stripe-implementation-planner](skills/external/stripe-ai/plugin--stripe-implementation-planner/SKILL.md) | - Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup. Use when the user needs personalized recommendations based on their business mode… |
+| [stripe-pay](skills/external/stripe-ai/plugin--stripe-pay/SKILL.md) | - Helps users send funds to another Stripe business, transfer money to a Stripe Profile handle or network ID, or ask whether an agent can pay a Stripe business. Use Stripe Directory to find or verify a recipient when … |
+| [stripe-projects](skills/external/stripe-ai/plugin--stripe-projects/SKILL.md) | Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: "I need a database", "set up auth", "add caching", "give me a Postgres", "provision Redis", "I need hosting"… |
 
 ## external/superpowers (15)
 

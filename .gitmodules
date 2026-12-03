@@ -128,3 +128,12 @@
 [submodule "ui/playwright"]
 	path = ui/playwright
 	url = https://github.com/microsoft/playwright.git
+[submodule "mcp/chrome-devtools-mcp"]
+	path = mcp/chrome-devtools-mcp
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
+[submodule "mcp/figma-mcp-server-guide"]
+	path = mcp/figma-mcp-server-guide
+	url = https://github.com/figma/mcp-server-guide.git
+[submodule "mcp/stripe-ai"]
+	path = mcp/stripe-ai
+	url = https://github.com/stripe/ai.git

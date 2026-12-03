@@ -38,6 +38,9 @@ COPY_REPOS = {
     # ui/: only the user-facing skills; the repos' .agents/.claude skills are for their own maintainers
     "ui/shadcn-ui": ["skills"],
     "ui/playwright": ["packages/playwright-core/src/tools/skills"],
+    "mcp/chrome-devtools-mcp": ["skills"],
+    "mcp/figma-mcp-server-guide": ["skills", "workflow-skills"],
+    "mcp/stripe-ai": ["providers/agent-plugins/plugin/skills"],
 }
 INDEX_ONLY_REPOS = ["community/claude-code-templates", "community/ruflo", "creative/open-design"]
 
