@@ -104,3 +104,36 @@
 [submodule "creative/remotion"]
 	path = creative/remotion
 	url = https://github.com/remotion-dev/remotion.git
+[submodule "ui/motion"]
+	path = ui/motion
+	url = https://github.com/motiondivision/motion.git
+[submodule "ui/penpot"]
+	path = ui/penpot
+	url = https://github.com/penpot/penpot.git
+[submodule "ui/shadcn-ui"]
+	path = ui/shadcn-ui
+	url = https://github.com/shadcn-ui/ui.git
+[submodule "ui/lucide"]
+	path = ui/lucide
+	url = https://github.com/lucide-icons/lucide.git
+[submodule "ui/dnd-kit"]
+	path = ui/dnd-kit
+	url = https://github.com/clauderic/dnd-kit.git
+[submodule "ui/recharts"]
+	path = ui/recharts
+	url = https://github.com/recharts/recharts.git
+[submodule "ui/axe-core"]
+	path = ui/axe-core
+	url = https://github.com/dequelabs/axe-core.git
+[submodule "ui/playwright"]
+	path = ui/playwright
+	url = https://github.com/microsoft/playwright.git
+[submodule "mcp/chrome-devtools-mcp"]
+	path = mcp/chrome-devtools-mcp
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
+[submodule "mcp/figma-mcp-server-guide"]
+	path = mcp/figma-mcp-server-guide
+	url = https://github.com/figma/mcp-server-guide.git
+[submodule "mcp/stripe-ai"]
+	path = mcp/stripe-ai
+	url = https://github.com/stripe/ai.git

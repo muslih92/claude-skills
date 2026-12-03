@@ -1,10 +1,10 @@
 # فهرس المهارات الخارجية
 
-إجمالي: **1555** مهارة من مستودعات كبيرة جداً لا تُنسخ داخل `skills/` — الروابط تفتح الملف في مستودعه الأصلي.
+إجمالي: **1550** مهارة من مستودعات كبيرة جداً لا تُنسخ داخل `skills/` — الروابط تفتح الملف في مستودعه الأصلي.
 يُولَّد تلقائياً بواسطة `scripts/sync-skills.py`. لتثبيت مهارة: انسخ مجلدها من الـ submodule إلى `~/.claude/skills/`.
 
 <!-- repo:community/claude-code-templates -->
-## community/claude-code-templates (851)
+## community/claude-code-templates (850)
 
 المصدر: https://github.com/davila7/claude-code-templates — مثبّت على `89e3690`
 
@@ -835,7 +835,6 @@
 | [react-state-management](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/react-state-management/SKILL.md) | web-development | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state mana… |
 | [roier-seo](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/roier-seo/SKILL.md) | web-development | Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/performance/accessibility scores, and automatically implements f… |
 | [segment-cdp](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/segment-cdp/SKILL.md) | web-development | Expert patterns for Segment Customer Data Platform including Analytics.js, server-side tracking, tracking plans with Protocols, identity resolution, destinations configuration, … |
-| [shadcn](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shadcn/SKILL.md) | web-development | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems. |
 | [shopify-apps](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shopify-apps/SKILL.md) | web-development | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, a… |
 | [shopify-development](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/shopify-development/SKILL.md) | web-development | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "checkout extension", "admin extension", … |
 | [sveltekit](https://github.com/davila7/claude-code-templates/blob/89e369060ff6558a46d4d267f24188b727c95f84/cli-tool/components/skills/web-development/sveltekit/SKILL.md) | web-development | Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework. |
@@ -1192,7 +1191,7 @@
 | [workflow-run](https://github.com/ruvnet/ruflo/blob/2d4180f662b44ccd9617fa7756e97e52afcc82bb/plugins/ruflo-workflows/skills/workflow-run/SKILL.md) |  | Run a workflow — drive an MCP workflow lifecycle (execute/pause/resume/cancel) or invoke + resume a native .claude/workflows/*.js orchestration via the Workflow tool |
 
 <!-- repo:creative/open-design -->
-## creative/open-design (383)
+## creative/open-design (379)
 
 المصدر: https://github.com/nexu-io/open-design — مثبّت على `556ccc5`
 
@@ -1286,11 +1285,7 @@
 | [field-notes-editorial-template](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/field-notes-editorial-template/SKILL.md) |  | Editorial "Field Notes" report template with soft paper background, serif hero typography, rounded pastel insight cards, and a retention chart panel. Use when users ask for a pr… |
 | [figma-code-connect-components](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-code-connect-components/SKILL.md) |  | Connect Figma design components to code components using Code Connect so design-system updates flow into the codebase automatically. |
 | [figma-create-design-system-rules](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-create-design-system-rules/SKILL.md) |  | Generate project-specific design system rules for Figma-to-code workflows. Useful for capturing tokens, naming, and lint rules in one source. |
-| [figma-create-new-file](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-create-new-file/SKILL.md) |  | Create a new blank Figma Design or FigJam file. Useful as the first step in scripted design-system or workshop workflows. |
 | [figma-extract](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/plugins/_official/atoms/figma-extract/SKILL.md) |  | Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot. |
-| [figma-generate-design](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-generate-design/SKILL.md) |  | Build or update screens in Figma from code or description using design system components. Translate app pages into Figma using design tokens. |
-| [figma-generate-library](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-generate-library/SKILL.md) |  | Build or update a professional-grade design system library in Figma from a codebase. Useful for keeping the Figma source of truth in sync with shipped components. |
-| [figma-use](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/figma-use/SKILL.md) |  | Run Figma Plugin API scripts for canvas writes, inspections, variables, and design-system work. Prerequisite for every other Figma skill in this catalogue. |
 | [finance-report](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/design-templates/finance-report/SKILL.md) |  | Quarterly / monthly financial report — masthead with KPIs, revenue and burn charts, P&L summary table, top-line highlights, and an outlook paragraph. Use when the brief mentions… |
 | [flowai-live-dashboard-template](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/design-templates/flowai-live-dashboard-template/SKILL.md) |  | Team-management dashboard skill in the FlowAI aesthetic — three tabs (Team Members, Team Details, Activity Log), KPI stat row, member table, role distribution bar chart, online … |
 | [flutter-animating-apps](https://github.com/nexu-io/open-design/blob/556ccc524a803e5d914883d888ee7e15c46b42ce/skills/flutter-animating-apps/SKILL.md) |  | Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design. |

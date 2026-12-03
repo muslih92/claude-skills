@@ -39,6 +39,9 @@
 |---|---|---|
 | `mcp/playwright-mcp` | خادم MCP من Microsoft للتحكم بالمتصفح عبر Playwright | اختبار واجهات StationOps وتطبيقات Lovable |
 | `mcp/servers` | الخوادم المرجعية الرسمية لـ MCP: filesystem، git، fetch، memory… | أمثلة عند بناء خادم MCP خاص (مثل بوت Telegram) |
+| `mcp/chrome-devtools-mcp` | خادم MCP الرسمي من Chrome DevTools: يتحكم بالمتصفح ويفحص الأداء والشبكة والكونسول، مع 8 مهارات (تتبع الأخطاء، الأداء LCP، إمكانية الوصول، تسرّب الذاكرة…) | فحص أداء StationOps وتطبيقات Lovable وإصلاح أخطائها |
+| `mcp/figma-mcp-server-guide` | دليل خادم Figma MCP الرسمي مع 20 مهارة (تصميم من الكود، كود من التصميم، أنظمة التصميم، المخططات…) | نفس مهارات Figma المفعّلة في حسابك، كنسخة دائمة |
+| `mcp/stripe-ai` | أدوات Stripe للوكلاء وخادم Stripe MCP (mcp.stripe.com) مع 11 مهارة (أفضل الممارسات، المدفوعات، الاشتراكات…) | الدفع والاشتراكات في منتجات المؤسسة مثل «منصّة» و«ختم» |
 
 ## إبداع وتصميم وفيديو — `creative/`
 
@@ -56,6 +59,19 @@
 | `creative/mcp-for-blender` | خادم MCP يربط Claude ببرنامج Blender للنمذجة ثلاثية الأبعاد | نماذج 3D بالأوامر |
 | `creative/hyperframes` | إطار HeyGen لتحويل HTML و CSS و JS إلى فيديو MP4، مع مهارات للوكلاء | فيديوهات إعلانية وتعليمية بالكود |
 | `creative/remotion` | إنشاء فيديو برمجياً بـ React، مع مهاراته الرسمية (14 مهارة) | فيديوهات بيانات وتقارير متحركة |
+
+## مكتبات الواجهات والاختبار — `ui/`
+
+| المجلد | المحتوى | الاستخدام لدينا |
+|---|---|---|
+| `ui/shadcn-ui` | مكونات shadcn/ui (Radix + Tailwind) مع مهارتيها الرسميتين: shadcn و migrate-radix-to-base | أساس واجهات React في منتجات المؤسسة |
+| `ui/motion` | مكتبة Motion (سابقاً Framer Motion) للحركة في React و JS | حركات الواجهات والانتقالات |
+| `ui/lucide` | مكتبة أيقونات Lucide (SVG مفتوحة) | الأيقونات الموحّدة — نفس أيقونات تصاميم StationOps |
+| `ui/dnd-kit` | السحب والإفلات في React | لوحات المهام وترتيب العناصر |
+| `ui/recharts` | رسوم بيانية لـ React مبنية على D3 | لوحات المؤشرات والتقارير |
+| `ui/penpot` | أداة تصميم مفتوحة المصدر بديلة لـ Figma | تصميم ذاتي الاستضافة بدون اشتراك |
+| `ui/axe-core` | محرك فحص إمكانية الوصول (Accessibility) | فحص التباين والملصقات قبل التسليم |
+| `ui/playwright` | إطار اختبار المتصفح، مع 3 مهارات رسمية: playwright-cli و component-testing و trace | الاختبار الآلي لـ StationOps وتطبيقات Lovable |
 
 ## البروتوكولات — `protocols/`
 
@@ -92,6 +108,8 @@ git commit -am "Update Anthropic submodules" && git push
 
 ```bash
 claude mcp add playwright npx @playwright/mcp@latest   # خادم Playwright MCP
+claude mcp add chrome-devtools npx chrome-devtools-mcp@latest   # Chrome DevTools MCP
+claude mcp add --transport http stripe https://mcp.stripe.com   # Stripe MCP (يطلب تسجيل دخول Stripe)
 npx claude-code-templates@latest                        # متصفح القوالب التفاعلي
 ```
 
@@ -108,7 +126,7 @@ npx claude-code-templates@latest                        # متصفح القوا�
 - `skills/muslih/` — مهاراتنا الخاصة (21st، ui-ux-pro-max، theme-palettes، muapi، Obsidian…)
 - `skills/community/` — مهارات مجتمعية مختارة (الكتابة، التسويق، n8n، Vercel، Hugging Face، NotebookLM…) مع تراخيصها
 - `skills/anthropic/<المستودع>/` — كل مهارات Anthropic من المستودعات أعلاه
-- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max و Remotion و HyperFrames و unslop و hallmark و anidoodle و papercraft (مع LICENSE و SOURCE.md)
+- `skills/external/<المستودع>/` — مهارات superpowers و SuperClaude و UI/UX Pro Max و Remotion و HyperFrames و unslop و hallmark و anidoodle و papercraft و shadcn و Playwright و Chrome DevTools و Figma و Stripe (مع LICENSE و SOURCE.md)
 - **[SKILLS-EXTERNAL.md](SKILLS-EXTERNAL.md)** — فهرس بأكثر من 1500 مهارة من claude-code-templates و ruflo و open-design، بروابط مباشرة للمصدر (لم تُنسخ لحجمها الكبير)
 
 لاستخدام أي مهارة في Claude Code: انسخ مجلدها إلى `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع).
