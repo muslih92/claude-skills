@@ -137,3 +137,6 @@
 [submodule "mcp/stripe-ai"]
 	path = mcp/stripe-ai
 	url = https://github.com/stripe/ai.git
+[submodule "creative/awesome-design-md"]
+	path = creative/awesome-design-md
+	url = https://github.com/VoltAgent/awesome-design-md.git

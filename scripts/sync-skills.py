@@ -182,6 +182,28 @@ def external_index(urls):
     return total
 
 
+DESIGN_REPO = "creative/awesome-design-md"
+
+
+def design_index(urls) -> int:
+    """DESIGNS.md: one link per brand DESIGN.md (design systems to hand to an agent). Keeps the old file if not checked out."""
+    repo = ROOT / DESIGN_REPO
+    if not checked_out(repo):
+        print(f"  skip (not checked out, kept old index): {DESIGN_REPO}")
+        return 0
+    sha = subprocess.check_output(["git", "-C", str(repo), "rev-parse", "HEAD"], text=True).strip()
+    base = f"{urls[DESIGN_REPO]}/blob/{sha}"
+    files = sorted(repo.glob("design-md/*/DESIGN.md"), key=lambda p: p.parent.name.lower())
+    lines = ["# فهرس أنظمة التصميم (DESIGN.md)", "",
+             f"**{len(files)}** نظام تصميم لمواقع معروفة من [awesome-design-md]({urls[DESIGN_REPO]}) — مثبّت على `{sha[:7]}`.",
+             "أعطِ الوكيل ملف DESIGN.md لموقع يعجبك ليبني واجهة بنفس الألوان والخطوط والمسافات.", "",
+             "| الموقع | الملف |", "|---|---|"]
+    lines += [f"| {p.parent.name} | [DESIGN.md]({base}/{p.relative_to(repo).as_posix()}) |" for p in files]
+    (ROOT / "DESIGNS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"  {DESIGN_REPO}: {len(files)} design systems indexed")
+    return len(files)
+
+
 def main_index(ext_total):
     groups = {}
     for sk in sorted(OUT.rglob("SKILL.md")):
@@ -240,6 +262,7 @@ def main():
             shutil.copytree(sk.parent, OUT / "muslih" / sk.parent.name, dirs_exist_ok=True)
     print("community (index only)")
     ext = external_index(submodule_urls())
+    design_index(submodule_urls())
     total = main_index(ext)
     print(f"{total} skills in skills/, {ext} in SKILLS-EXTERNAL.md")
 

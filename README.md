@@ -59,6 +59,7 @@
 | `creative/mcp-for-blender` | خادم MCP يربط Claude ببرنامج Blender للنمذجة ثلاثية الأبعاد | نماذج 3D بالأوامر |
 | `creative/hyperframes` | إطار HeyGen لتحويل HTML و CSS و JS إلى فيديو MP4، مع مهارات للوكلاء | فيديوهات إعلانية وتعليمية بالكود |
 | `creative/remotion` | إنشاء فيديو برمجياً بـ React، مع مهاراته الرسمية (14 مهارة) | فيديوهات بيانات وتقارير متحركة |
+| `creative/awesome-design-md` | 134 ملف DESIGN.md لأنظمة تصميم مواقع معروفة (Stripe، Linear، Shopify، Vercel…): ألوان، خطوط، مسافات، مكونات — مفهرسة في **[DESIGNS.md](DESIGNS.md)** | نعطي الوكيل ملف موقع يعجبك ليبني واجهات منتجاتنا بنفس الجودة |
 
 ## مكتبات الواجهات والاختبار — `ui/`
 
